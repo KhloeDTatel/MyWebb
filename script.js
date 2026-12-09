@@ -2,59 +2,77 @@ const hobbyData = {
   valorant: {
     title: "Valorant",
     items: [
-      { src: "images/valorant/1.png", fallback: "https://i.imgur.com/bM84lHP.png", caption: "Clutch Round" },
-      { src: "images/valorant/2.png", fallback: "https://i.imgur.com/hemZZL0.png", caption: "Match MVP" },
-      { src: "images/valorant/3.png", fallback: "https://i.imgur.com/6vT8Rp5.png", caption: "Comp Queue" },
-      { src: "images/valorant/4.png", fallback: "https://i.imgur.com/bM84lHP.png", caption: "Lobby Squad" }
+      { src: "images/valorant/gg weaks -the botfrag.png", caption: "GG weaks said by botfrag" },
+      { src: "images/valorant/last player standing lmao.png", caption: "Last player standing.." },
+      { src: "images/valorant/life as pocket sage p2.png", caption: "life as pocket Sage p2" },
+      { src: "images/valorant/life as pocket sage p4.png", caption: "life as pocket Sage" },
+      { src: "images/valorant/my driver aceee.png", caption: "My Driver Aceee" },
+      { src: "images/valorant/my life as pocket sage.png", caption: "life as Pocket Sage p1" },
+      { src: "images/valorant/revive and killefd.png", caption: "Revive and Killed" },
     ]
   },
   roblox: {
     title: "Roblox",
     items: [
-      { src: "images/roblox/1.png", fallback: "https://i.imgur.com/hemZZL0.png", caption: "Co-op Lobby" },
-      { src: "images/roblox/2.png", fallback: "https://i.imgur.com/bM84lHP.png", caption: "Avatar Fit" },
-      { src: "images/roblox/3.png", fallback: "https://i.imgur.com/6vT8Rp5.png", caption: "Obby Run" },
-      { src: "images/roblox/4.png", fallback: "https://i.imgur.com/hemZZL0.png", caption: "Late Night" }
+      { src: "images/roblox/2p game.png", caption: "2p Game" },
+      { src: "images/roblox/brookhaven.png", caption: "Brookhaven" },
+      { src: "images/roblox/silly mistake roblox.png", caption: "ahaha bob-" },
     ]
   },
   manhwa: {
     title: "Manhwa & Novel",
     items: [
-      { src: "images/manhwa/1.png", fallback: "https://i.imgur.com/bM84lHP.png", caption: "Favorite Arc" },
-      { src: "images/manhwa/2.png", fallback: "https://i.imgur.com/hemZZL0.png", caption: "Top Manhwa" },
-      { src: "images/manhwa/3.png", fallback: "https://i.imgur.com/6vT8Rp5.png", caption: "Webnovel Read" },
-      { src: "images/manhwa/4.png", fallback: "https://i.imgur.com/bM84lHP.png", caption: "Reading List" }
+      { src: "images/manhwa/authorof my own destiny.png", caption: "FIONAAAA - author of my own destiny" },
+      { src: "images/manhwa/devourer.png", caption: "Villain aura bru - Devourer" },
+      { src: "images/manhwa/disaster class hero.png", caption: "Ophiuchus sanctuary - disaster class hero" },
+      { src: "images/manhwa/eleceed kayden.jpg", caption: "KAYYYDEEN BREAK - Eleceed" },
+      { src: "images/manhwa/flower w a sword.png", caption: " HAWT YURIEN - Flower with a sword" },
+      { src: "images/manhwa/flower w a swordd.png", caption: "ECHIDNA ROAAASSS- Flower with a sword" },
+      { src: "images/manhwa/fortune telling princess.png", caption: "CAMILAAA - Fortune Telling Princess" },
+      { src: "images/manhwa/golden hair elementalist.png", caption: "come from the depths of the seas and come to me ENDAIRONNNN- Golden Hair Elementalist" },
+      { src: "images/manhwa/my secretkyhothusband.jpg", caption: "MY SECRETLY HAWT HUSBAND" },
+      {src: "images/manhwa/romhs.png", caption: "Return of mount Hua sect<33" },
+      { src: "images/manhwa/S-Class Hunter Doesn’t Want To Be A Villainous Princess.jpg", caption: "S-Class Hunter Doesn’t Want To Be A Villainous Princess" },
+      { src: "images/manhwa/stepmothersmarchen.png", caption: "Stepmother's Marchen" },
+      { src: "images/manhwa/transmigrators piv2.png", caption: "Villain:33 - Transmigrators POV" },
+      { src: "images/manhwa/transmigrators priv.jpg", caption: "MY SHAYLAAAA TVT - Transmigrators POV" },
+      { src: "images/manhwa/transmigrators priv.png", caption: "CIEL - Transmigrators POV" }
     ]
   },
   genshin: {
     title: "Genshin",
     items: [
-      { src: "images/pics/genshin1.png", fallback: "https://i.imgur.com/bM84lHP.png", caption: "Teyvat Scenery" },
-      { src: "images/pics/genshin2.png", fallback: "https://i.imgur.com/hemZZL0.png", caption: "Main Party" },
-      { src: "images/pics/genshin3.png", fallback: "https://i.imgur.com/6vT8Rp5.png", caption: "Boss Clear" },
-      { src: "images/pics/genshin4.png", fallback: "https://i.imgur.com/bM84lHP.png", caption: "Co-op Domain" }
+      { src: "images/roblox/genshin.png", caption: "Noelleee" },
+      { src: "images/roblox/genshin2.png", caption: "Sadistic Kaeya" },
     ]
   },
   moments: {
     title: "Random Moments Pics",
     items: [
-      { src: "images/pics/1.jpg", fallback: "https://i.imgur.com/hemZZL0.png", caption: "Campus Life" },
-      { src: "images/pics/2.jpg", fallback: "https://i.imgur.com/bM84lHP.png", caption: "With Friends" },
-      { src: "images/pics/3.jpg", fallback: "https://i.imgur.com/6vT8Rp5.png", caption: "Study Grind" },
-      { src: "images/pics/4.jpg", fallback: "https://i.imgur.com/2Om6mBw.png", caption: "Core Memory" }
+      { src: "images/pics/valstreamer.jpg", caption: "W a valorant streamer" },
+      { src: "images/pics/wlablab2.jpeg", caption: "w my lablab" },
+      { src: "images/pics/wlablab.jpg", caption: "w my lablab pt2" },
+      { src: "images/pics/wbetty.jpg", caption: "life as a mom" },
+      { src: "images/pics/doggo.jpg", caption: "My Doggo using me as pillow" },
+      {src: "images/pics/review session.jpg", caption: "Review Session of DISCMAT LMAO" }
     ]
   }
 };
 
 const socialsGalleryData = [
-  { src: "images/pics/1.jpg", fallback: "https://i.imgur.com/hemZZL0.png", caption: "SM Scholar" },
-  { src: "images/pics/2.jpg", fallback: "https://i.imgur.com/bM84lHP.png", caption: "With Friends" },
-  { src: "images/pics/3.jpg", fallback: "https://i.imgur.com/6vT8Rp5.png", caption: "First Year" },
-  { src: "images/pics/4.jpg", fallback: "https://i.imgur.com/2Om6mBw.png", caption: "STI Memories" },
-  { src: "images/pics/5.jpg", fallback: "https://i.imgur.com/hemZZL0.png", caption: "Quiz Bee" },
-  { src: "images/pics/6.jpg", fallback: "https://i.imgur.com/bM84lHP.png", caption: "Speech Event" },
-  { src: "images/pics/7.jpg", fallback: "https://i.imgur.com/6vT8Rp5.png", caption: "Art Painting" },
-  { src: "images/pics/8.jpg", fallback: "https://i.imgur.com/hemZZL0.png", caption: "Fur Babies" }
+  { src: "images/pics/ayalatriangle.jpg", caption: "Ayala Triangle" },
+  { src: "images/pics/betty.jpeg", caption: "Mah Betty" },
+  { src: "images/pics/clarkroadtrip.jpg", caption: "Roadtrip" },
+  { src: "images/pics/frens.jpeg", caption: "W my friendss" },
+  { src: "images/pics/idk.jpeg", caption: "Died after a month:(" },
+  { src: "images/pics/mallafterclass.jpg", caption: "Afterclass" },
+  { src: "images/pics/painting (2).jpg", caption: "Art Painting by mii" },
+  { src: "images/pics/playingpvz.png", caption: "5 yr old me playing PVZ" },
+  { src: "images/pics/quizbee.jpg", caption: "Quizbee" },
+  { src: "images/pics/roblox.png", caption: ">//<" },
+  { src: "images/pics/speech grad.jpg", caption: "Graduation speech" },
+  { src: "images/pics/wfriends5.jpg", caption: "Picnic w frens" },
+  { src: "images/pics/giftss.jpg", caption: "Gifts to meeee" }
 ];
 
 function initFloatingPetals() {
@@ -117,19 +135,6 @@ function initNavigation() {
   });
 }
 
-function attachImageFallbacks(root = document) {
-  const imgs = root.querySelectorAll("img[data-fallback]");
-  imgs.forEach(img => {
-    img.addEventListener("error", function handleErr() {
-      const fb = img.getAttribute("data-fallback");
-      if (fb && img.src !== fb) {
-        img.src = fb;
-      }
-      img.removeEventListener("error", handleErr);
-    });
-  });
-}
-
 function openLightbox(src, captionText = "") {
   const modal = document.getElementById("lightbox-modal");
   const modalImg = document.getElementById("lightbox-img");
@@ -180,15 +185,27 @@ function initChatWithMe() {
   const chatBtns = document.querySelectorAll(".chat-btn");
 
   const replies = {
-    "What do you love building?":
-      "I love building mobile apps in Android Studio (Kotlin, Jetpack Compose, Java) and interactive web platforms where clean backend logic meets pastel, gamified UI/UX!",
-    "Tell me a fun fact!":
-      "I never became complacent again after getting a -10 in our Senior High School Mobile Programming class because my final app's database wasn't fully functioning! Now I double-check every schema and pipeline.",
-    "What are your current tech interests?":
-      "Right now I'm deep into Mobile & Web Development, Cybersecurity (CTFs on CyLab & IBM SkillsBuild), Linux administration (RHEL), and on-device ML pipelines!",
-    "How do you stay organized?":
-      "As an ENTJ, I have a huge fondness for organizing things—from my daily schedule and to-do lists to my workspace and living space, everything has a structured list!"
-  };
+  "Why do you love building/coding?":
+    "because I'm bored :')) and I like the feeling of building sumth because its a valuable experience too. Its also kinda my way to cope, you'll never see me stressing out what to do because doing a lot of things is my way to fight stress.",
+  "Tell an open secret?..":
+    "No:pp",
+  "Current tech interests?":
+    "I dont have, that's why I learn Cybersec, Networking, UI/UX, mob/web programming all at the same time",
+  "Are you taken?":
+    "Yes! Currently we're 2years (I the one who chased for a yr>//<)",
+  "Why this specific theme/aesthetic?":
+    "It aligns to my first theme which is cotton candy, I just tweaked it to Japanese Sakura petal flowing because currently I binge watch Japanese anime and its motivating, the color came from my fave flowers which are hydrangeas.",
+  "How long did it take you to build this site?":
+    "idk maybe prolly estimated 5 hrs of coding per day inconsistent days but it took me 5 months. From 1st yr 2nd sem to 2nd yr 1st sem sembreak.",
+  "Which project was born purely out of spite or mild inconvenience?":
+    "Cherry cipher, from DNETCOM capture the flag activity that got me staring at your empty seat- just kidding. 30 minutes of staring to my screen loading all output.",
+  "What is something that people always assume about you before they actually talk to you?":
+    "I asked lots of my friends abt this and they said I look approachable, some say i look intimidating, some say i looked quiet not until my mouth yapped",
+  "If you weren't in tech or design, what would your alternate-universe career be?":
+    "Field Archaeologist / Geologist because I like reading, specifically history. I'm amazed how previous civilizations lived and perished, how the past have shaped us, also the beliefs of other countries/ places. I like learning it.",
+  "What is a flaw or habit you're actively trying to unlearn right now?":
+    "Perfectionism, but its etched deep in my bonez. Simply high standards."
+};
 
   chatBtns.forEach(btn => {
     btn.addEventListener("click", () => {
@@ -197,7 +214,7 @@ function initChatWithMe() {
 
       const userDiv = document.createElement("div");
       userDiv.className = "chat-msg user";
-      userDiv.innerHTML = `<span class="chat-sender">Visitor:</span><p>${q}</p>`;
+      userDiv.innerHTML = `<span class="chat-sender">Me:</span><p>${q}</p>`;
       chatBox.appendChild(userDiv);
 
       setTimeout(() => {
@@ -226,13 +243,11 @@ function renderHobbyGallery(categoryKey) {
     .map(
       item => `
       <div class="hover-img-card" data-caption="${item.caption}">
-        <img src="${item.src}" data-fallback="${item.fallback}" alt="${item.caption}" class="expandable-img">
+        <img src="${item.src}" alt="${item.caption}" class="expandable-img">
       </div>
     `
     )
     .join("");
-
-  attachImageFallbacks(gridEl);
 }
 
 function initHobbiesConnectors() {
@@ -272,12 +287,11 @@ function initSocialsAndPet() {
       .map(
         item => `
         <div class="hover-img-card" data-caption="${item.caption}">
-          <img src="${item.src}" data-fallback="${item.fallback}" alt="${item.caption}" class="expandable-img">
+          <img src="${item.src}" alt="${item.caption}" class="expandable-img">
         </div>
       `
       )
       .join("");
-    attachImageFallbacks(gridEl);
   }
 
   const pet = document.getElementById("roaming-pet");
@@ -288,11 +302,15 @@ function initSocialsAndPet() {
   let dir = 1;
   const phrases = [
     "Hewwo! ♡",
-    "Click a photo!",
-    "Hardwork beats all!",
-    "Yay Kyo! ✿",
-    "So many memories~",
-    "Purr~ ♡"
+    "Find my irl photo above if u can :3",
+    "You may wonder why I don't have a leg,  neither do I, but I can still roam around! UwU",
+    "I'm kinda difficult to make and produce according to Khloe",
+    "I'm a bunny, because I was the first plushie that Khloe ever got from Thomas",
+    "Purr~ ♡",
+    "I'm the 1st monthsary gift of Thomas to Khloe",
+    "I actually have a dress but Khloe can't do it because she is not good at intricate shapes",
+    "Papipapipum~ ♡",
+
   ];
 
   setInterval(() => {
@@ -321,336 +339,12 @@ function initSocialsAndPet() {
     }, 220);
   });
 }
-
-const TILE = 32;
-const BASE_MAZE = [
-  [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
-  [1,2,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,2,1],
-  [1,0,1,1,0,1,0,1,0,1,0,1,0,1,0,1,1,0,1],
-  [1,0,1,0,0,0,0,1,0,0,0,1,0,0,0,0,1,0,1],
-  [1,0,0,0,1,1,0,1,1,3,1,1,0,1,1,0,0,0,1],
-  [1,1,1,0,1,0,0,0,3,3,3,0,0,0,1,0,1,1,1],
-  [1,0,0,0,0,0,1,3,1,3,1,3,1,0,0,0,0,0,1],
-  [1,1,1,0,1,0,1,3,1,1,1,3,1,0,1,0,1,1,1],
-  [1,0,0,0,1,1,0,0,0,3,0,0,0,1,1,0,0,0,1],
-  [1,0,1,0,0,0,0,1,0,1,0,1,0,0,0,0,1,0,1],
-  [1,0,1,1,0,1,0,1,0,1,0,1,0,1,0,1,1,0,1],
-  [1,2,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,2,1],
-  [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1]
-];
-
-let mazeGrid = [];
-let mazeAnimId = null;
-let mazeRunning = false;
-let score = 0;
-let dotsRemaining = 0;
-let lives = 3;
-let powerTimer = 0;
-let petalAngle = 0;
-
-const player = {
-  x: 9,
-  y: 8,
-  dirX: 0,
-  dirY: 0,
-  nextX: 0,
-  nextY: 0,
-  tickCounter: 0
-};
-
-let windSpirits = [];
-
-function resetMazeState() {
-  mazeGrid = BASE_MAZE.map(row => [...row]);
-  score = 0;
-  lives = 3;
-  powerTimer = 0;
-  dotsRemaining = 0;
-
-  for (let r = 0; r < mazeGrid.length; r++) {
-    for (let c = 0; c < mazeGrid[r].length; c++) {
-      if (mazeGrid[r][c] === 0 || mazeGrid[r][c] === 2) {
-        dotsRemaining++;
-      }
-    }
-  }
-
-  resetPositions();
-  updateMazeHUD();
-  const overlay = document.getElementById("maze-overlay");
-  if (overlay) overlay.classList.add("hidden");
-}
-
-function resetPositions() {
-  player.x = 9;
-  player.y = 8;
-  player.dirX = 0;
-  player.dirY = 0;
-  player.nextX = 0;
-  player.nextY = 0;
-
-  windSpirits = [
-    { x: 8, y: 5, dx: -1, dy: 0, color: "#c084fc" },
-    { x: 9, y: 5, dx: 0, dy: -1, color: "#38bdf8" },
-    { x: 10, y: 5, dx: 1, dy: 0, color: "#fb7185" }
-  ];
-}
-
-function updateMazeHUD() {
-  const sEl = document.getElementById("maze-score");
-  const dEl = document.getElementById("maze-dots");
-  const lEl = document.getElementById("maze-lives");
-  if (sEl) sEl.textContent = String(score);
-  if (dEl) dEl.textContent = String(dotsRemaining);
-  if (lEl) lEl.textContent = "♥".repeat(Math.max(0, lives));
-}
-
-function isWalkable(c, r) {
-  if (r < 0 || r >= mazeGrid.length || c < 0 || c >= mazeGrid[0].length) return false;
-  return mazeGrid[r][c] !== 1;
-}
-
-function stepGameLogic() {
-  if (powerTimer > 0) powerTimer--;
-
-  if (
-    (player.nextX !== 0 || player.nextY !== 0) &&
-    isWalkable(player.x + player.nextX, player.y + player.nextY)
-  ) {
-    player.dirX = player.nextX;
-    player.dirY = player.nextY;
-  }
-
-  if (isWalkable(player.x + player.dirX, player.y + player.dirY)) {
-    player.x += player.dirX;
-    player.y += player.dirY;
-  }
-
-
-  const currentTile = mazeGrid[player.y][player.x];
-  if (currentTile === 0) {
-    mazeGrid[player.y][player.x] = 3;
-    score += 10;
-    dotsRemaining--;
-  } else if (currentTile === 2) {
-    mazeGrid[player.y][player.x] = 3;
-    score += 50;
-    dotsRemaining--;
-    powerTimer = 32; 
-  }
-
-  if (dotsRemaining <= 0) {
-    showMazeEnd("Canopy Cleared!", `Your Sakura Petal collected every drop of pollen! Final Score: ${score}`);
-    return;
-  }
-
-  windSpirits.forEach(spirit => {
-    const dirs = [
-      { dx: 1, dy: 0 },
-      { dx: -1, dy: 0 },
-      { dx: 0, dy: 1 },
-      { dx: 0, dy: -1 }
-    ];
-
-    const valid = dirs.filter(d => isWalkable(spirit.x + d.dx, spirit.y + d.dy));
-    const nonReverse = valid.filter(d => !(d.dx === -spirit.dx && d.dy === -spirit.dy));
-    const choices = nonReverse.length > 0 ? nonReverse : valid;
-
-    if (choices.length > 0) {
-      const pick = choices[Math.floor(Math.random() * choices.length)];
-      spirit.dx = pick.dx;
-      spirit.dy = pick.dy;
-      spirit.x += pick.dx;
-      spirit.y += pick.dy;
-    }
-
-    if (spirit.x === player.x && spirit.y === player.y) {
-      if (powerTimer > 0) {
-        score += 100;
-        spirit.x = 9;
-        spirit.y = 5;
-      } else {
-        lives--;
-        updateMazeHUD();
-        if (lives <= 0) {
-          showMazeEnd("Carried by the Wind!", `Final Score: ${score}. Tap Play Again to guide your petal!`);
-        } else {
-          resetPositions();
-        }
-      }
-    }
-  });
-
-  updateMazeHUD();
-}
-
-function drawSakuraPetal(ctx, cx, cy, radius, angle) {
-  ctx.save();
-  ctx.translate(cx, cy);
-  ctx.rotate(angle);
-
-  for (let i = 0; i < 5; i++) {
-    ctx.save();
-    ctx.rotate((i * Math.PI * 2) / 5);
-    ctx.beginPath();
-    ctx.moveTo(0, 0);
-    ctx.quadraticCurveTo(-radius * 0.55, -radius * 0.7, 0, -radius);
-    ctx.quadraticCurveTo(radius * 0.55, -radius * 0.7, 0, 0);
-    ctx.fillStyle = powerTimer > 0 ? "#fde047" : "#f472b6";
-    ctx.fill();
-    ctx.restore();
-  }
-
-  ctx.beginPath();
-  ctx.arc(0, 0, radius * 0.28, 0, Math.PI * 2);
-  ctx.fillStyle = "#fffbeb";
-  ctx.fill();
-  ctx.restore();
-}
-
-function renderMaze() {
-  const canvas = document.getElementById("maze-canvas");
-  if (!canvas) return;
-  const ctx = canvas.getContext("2d");
-
-  ctx.fillStyle = "#1e1028";
-  ctx.fillRect(0, 0, canvas.width, canvas.height);
-
-  for (let r = 0; r < mazeGrid.length; r++) {
-    for (let c = 0; c < mazeGrid[r].length; c++) {
-      const cell = mazeGrid[r][c];
-      const x = c * TILE;
-      const y = r * TILE;
-
-      if (cell === 1) {
-        ctx.fillStyle = "#3b174d";
-        ctx.fillRect(x + 2, y + 2, TILE - 4, TILE - 4);
-        ctx.strokeStyle = "#ec4899";
-        ctx.lineWidth = 1.5;
-        ctx.strokeRect(x + 3, y + 3, TILE - 6, TILE - 6);
-      } else if (cell === 0) {
-        ctx.beginPath();
-        ctx.arc(x + TILE / 2, y + TILE / 2, 3.5, 0, Math.PI * 2);
-        ctx.fillStyle = "#fde047";
-        ctx.fill();
-      } else if (cell === 2) {
-        ctx.beginPath();
-        ctx.arc(x + TILE / 2, y + TILE / 2, 7, 0, Math.PI * 2);
-        ctx.fillStyle = "#7dd3fc";
-        ctx.fill();
-      }
-    }
-  }
-
-  windSpirits.forEach(s => {
-    const sx = s.x * TILE + TILE / 2;
-    const sy = s.y * TILE + TILE / 2;
-    ctx.beginPath();
-    ctx.arc(sx, sy, 10, 0, Math.PI * 2);
-    ctx.fillStyle = powerTimer > 0 ? "#93c5fd" : s.color;
-    ctx.fill();
-    ctx.strokeStyle = "#ffffff";
-    ctx.lineWidth = 2;
-    ctx.stroke();
-  });
-
-  petalAngle += 0.06;
-  drawSakuraPetal(
-    ctx,
-    player.x * TILE + TILE / 2,
-    player.y * TILE + TILE / 2,
-    12,
-    petalAngle
-  );
-}
-
-function mazeLoop() {
-  if (!mazeRunning) return;
-  player.tickCounter++;
-  if (player.tickCounter % 11 === 0) {
-    stepGameLogic();
-  }
-  renderMaze();
-  mazeAnimId = requestAnimationFrame(mazeLoop);
-}
-
-function showMazeEnd(title, desc) {
-  mazeRunning = false;
-  if (mazeAnimId) cancelAnimationFrame(mazeAnimId);
-  const overlay = document.getElementById("maze-overlay");
-  const tEl = document.getElementById("maze-status-title");
-  const dEl = document.getElementById("maze-status-desc");
-  if (tEl) tEl.textContent = title;
-  if (dEl) dEl.textContent = desc;
-  if (overlay) overlay.classList.remove("hidden");
-}
-
-function startMazeGame() {
-  if (mazeGrid.length === 0) resetMazeState();
-  if (!mazeRunning) {
-    mazeRunning = true;
-    mazeLoop();
-  }
-}
-
-function stopMazeGame() {
-  mazeRunning = false;
-  if (mazeAnimId) cancelAnimationFrame(mazeAnimId);
-}
-
-function initMazeControls() {
-  resetMazeState();
-
-  window.addEventListener("keydown", e => {
-    if (!mazeRunning) return;
-    if (["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", " "].includes(e.key)) {
-      e.preventDefault();
-    }
-    if (e.key === "ArrowUp" || e.key === "w" || e.key === "W") {
-      player.nextX = 0; player.nextY = -1;
-    } else if (e.key === "ArrowDown" || e.key === "s" || e.key === "S") {
-      player.nextX = 0; player.nextY = 1;
-    } else if (e.key === "ArrowLeft" || e.key === "a" || e.key === "A") {
-      player.nextX = -1; player.nextY = 0;
-    } else if (e.key === "ArrowRight" || e.key === "d" || e.key === "D") {
-      player.nextX = 1; player.nextY = 0;
-    }
-  });
-
-  document.querySelectorAll(".dpad-btn").forEach(btn => {
-    btn.addEventListener("click", () => {
-      const dir = btn.getAttribute("data-dir");
-      if (dir === "up") { player.nextX = 0; player.nextY = -1; }
-      if (dir === "down") { player.nextX = 0; player.nextY = 1; }
-      if (dir === "left") { player.nextX = -1; player.nextY = 0; }
-      if (dir === "right") { player.nextX = 1; player.nextY = 0; }
-    });
-  });
-
-  const restartBtn = document.getElementById("maze-restart-btn");
-  const playAgainBtn = document.getElementById("maze-play-again");
-  if (restartBtn) {
-    restartBtn.addEventListener("click", () => {
-      resetMazeState();
-      startMazeGame();
-    });
-  }
-  if (playAgainBtn) {
-    playAgainBtn.addEventListener("click", () => {
-      resetMazeState();
-      startMazeGame();
-    });
-  }
-}
-
 document.addEventListener("DOMContentLoaded", () => {
   initFloatingPetals();
   initNavigation();
-  attachImageFallbacks();
   initLightbox();
   initChatWithMe();
   initHobbiesConnectors();
   initLinkedInVault();
   initSocialsAndPet();
-  initMazeControls();
 });
