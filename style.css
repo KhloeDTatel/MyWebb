@@ -189,6 +189,7 @@ body {
   margin-bottom: 34px;
   background: linear-gradient(135deg, #be185d 0%, #ec4899 50%, #9333ea 100%);
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
@@ -382,6 +383,7 @@ body {
   font-weight: 800;
   background: linear-gradient(135deg, var(--pink-deep), var(--purple-bright));
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
   margin-bottom: 6px;
 }
