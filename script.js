@@ -9,6 +9,7 @@ const hobbyData = {
       { src: "images/valorant/my driver aceee.png", caption: "My Driver Aceee" },
       { src: "images/valorant/my life as pocket sage.png", caption: "life as Pocket Sage p1" },
       { src: "images/valorant/revive and killefd.png", caption: "Revive and Killed" },
+      { src: "images/morepics/5man Valorant.jpg", caption: "5man Valorant" },
     ]
   },
   roblox: {
@@ -17,6 +18,8 @@ const hobbyData = {
       { src: "images/roblox/2p game.png", caption: "2p Game" },
       { src: "images/roblox/brookhaven.png", caption: "Brookhaven" },
       { src: "images/roblox/silly mistake roblox.png", caption: "ahaha bob-" },
+      { src: "images/morepics/;(( sniff.jpeg", caption: "Sniff" },
+      { src: "images/morepics/sniff gg ez kids.jpg", caption: "Sniff, GG EZ kids" }
     ]
   },
   manhwa: {
@@ -36,7 +39,8 @@ const hobbyData = {
       { src: "images/manhwa/stepmothersmarchen.png", caption: "Stepmother's Marchen" },
       { src: "images/manhwa/transmigrators piv2.png", caption: "Villain:33 - Transmigrators POV" },
       { src: "images/manhwa/transmigrators priv.jpg", caption: "MY SHAYLAAAA TVT - Transmigrators POV" },
-      { src: "images/manhwa/transmigrators priv.png", caption: "CIEL - Transmigrators POV" }
+      { src: "images/manhwa/transmigrators priv.png", caption: "CIEL - Transmigrators POV" },
+      { src: "images/morepics/JUANITO ALFONSOOO.jpg", caption: "Juanito Alfonso" }
     ]
   },
   genshin: {
@@ -44,6 +48,7 @@ const hobbyData = {
     items: [
       { src: "images/roblox/genshin.png", caption: "Noelleee" },
       { src: "images/roblox/genshin2.png", caption: "Sadistic Kaeya" },
+      { src: "images/morepics/Genshi (Havent unlocked Inazuma, at fontaine already).jpeg", caption: "Genshin - Inazuma not unlocked, already in Fontaine" }
     ]
   },
   moments: {
@@ -54,7 +59,27 @@ const hobbyData = {
       { src: "images/pics/wlablab.jpg", caption: "w my lablab pt2" },
       { src: "images/pics/wbetty.jpg", caption: "life as a mom" },
       { src: "images/pics/doggo.jpg", caption: "My Doggo using me as pillow" },
-      {src: "images/pics/review session.jpg", caption: "Review Session of DISCMAT LMAO" }
+      {src: "images/pics/review session.jpg", caption: "Review Session of DISCMAT LMAO" },
+      { src: "images/morepics/Ayala gala.jpeg", caption: "Ayala Gala" },
+      { src: "images/morepics/Betty teefs.jpg", caption: "Betty's teefs" },
+      { src: "images/morepics/Betty's baby pic.jpg", caption: "Betty's baby pic" },
+      { src: "images/morepics/church.jpg", caption: "Church" },
+      { src: "images/morepics/church2.jpg", caption: "Church pt2" },
+      { src: "images/morepics/curly chimken.jpg", caption: "Curly Chimken" },
+      { src: "images/morepics/doggo2.jpg", caption: "Doggo pt2" },
+      { src: "images/morepics/expensive paintbruhhs.jpeg", caption: "Expensive paint" },
+      { src: "images/morepics/Filinvest Alabung.jpg", caption: "Filinvest Alabang" },
+      { src: "images/morepics/me drawed our Betty.jpg", caption: "I drew our Betty" },
+      { src: "images/morepics/mink girlie x mlue guy.jpeg", caption: "Mink girlie x blue guy" },
+      { src: "images/morepics/my 5'1 hayt...jpeg", caption: "My 5'1 height" },
+      { src: "images/morepics/my fave  jacket.jpeg", caption: "My favorite jacket" },
+      { src: "images/morepics/my old id.jpeg", caption: "My old ID" },
+      { src: "images/morepics/photobooth2.jpg", caption: "Photobooth" },
+      { src: "images/morepics/postermakingg.jpeg", caption: "Poster making" },
+      { src: "images/morepics/SHOGUN SUSHI.jpg", caption: "Shogun Sushi" },
+      { src: "images/morepics/SM1.jpeg", caption: "SM" },
+      { src: "images/morepics/wahcalookin at.jpeg", caption: "What am I looking at" },
+      { src: "images/morepics/wimming  w frens.jpeg", caption: "Swimming with friends" }
     ]
   }
 };
@@ -72,7 +97,38 @@ const socialsGalleryData = [
   { src: "images/pics/roblox.png", caption: ">//<" },
   { src: "images/pics/speech grad.jpg", caption: "Graduation speech" },
   { src: "images/pics/wfriends5.jpg", caption: "Picnic w frens" },
-  { src: "images/pics/giftss.jpg", caption: "Gifts to meeee" }
+  { src: "images/pics/giftss.jpg", caption: "Gifts to meeee" },
+  { src: "images/morepics/at condo.jpg", caption: "At Condo" },
+  { src: "images/morepics/Baguioop.jpg", caption: "Baguio" },
+  { src: "images/morepics/chomky gattoo.jpg", caption: "Chomky Gattoo" },
+  { src: "images/morepics/CONCERT.jpg", caption: "Concert" },
+  { src: "images/morepics/Condo...jpeg", caption: "Condo..." },
+  { src: "images/morepics/doggo.jpg", caption: "Doggo" },
+  { src: "images/morepics/escapo.jpg", caption: "Escape" },
+  { src: "images/morepics/FESTIII.jpg", caption: "Festival" },
+  { src: "images/morepics/Filinvest2.jpeg", caption: "Filinvest" },
+  { src: "images/morepics/arduino.jpg", caption: "Arduino" },
+  { src: "images/morepics/Japaneeeeeeese nyom.jpeg", caption: "Japanese food" },
+  { src: "images/morepics/japanese restau.jpeg", caption: "Japanese restaurant" },
+  { src: "images/morepics/koiiii.jpg", caption: "Koi" },
+  { src: "images/morepics/Mesa.jpg", caption: "Mesa" },
+  { src: "images/morepics/Mianoing.jpg", caption: "Mianoing" },
+  { src: "images/morepics/MIMINGG.jpg", caption: "Miming" },
+  { src: "images/morepics/Mirrawr shot.jpeg", caption: "Mirror shot" },
+  { src: "images/morepics/MOCHII.jpg", caption: "Mochi" },
+  { src: "images/morepics/PH staduimm.jpeg", caption: "Philippine Stadium" },
+  { src: "images/morepics/Phil arenaaa w lablab.jpeg", caption: "Philippine Arena with lablab" },
+  { src: "images/morepics/PHOTOBOOTHH.png", caption: "Photobooth" },
+  { src: "images/morepics/poetry comp.jpg", caption: "Poetry competition" },
+  { src: "images/morepics/poetry comp2.jpg", caption: "Poetry competition 2" },
+  { src: "images/morepics/proj and coffee.jpg", caption: "Project and coffee" },
+  { src: "images/morepics/Restau2.jpeg", caption: "Restaurant" },
+  { src: "images/morepics/school fittt.jpg", caption: "School fit" },
+  { src: "images/morepics/sunset.jpeg", caption: "Sunset" },
+  { src: "images/morepics/w frenss.jpeg", caption: "With friends" },
+  { src: "images/morepics/w lablab at church.jpeg", caption: "With lablab at church" },
+  { src: "images/morepics/w my clasmeyts.jpeg", caption: "With classmates" },
+  { src: "images/morepics/wimming w fam (above the mountain).jpg", caption: "Swimming with family above the mountain" }
 ];
 
 function initFloatingPetals() {
