@@ -18,7 +18,6 @@ const hobPics = {
       { src: "images/roblox/2p game.png", cap: "2p Game" },
       { src: "images/roblox/brookhaven.png", cap: "Brookhaven" },
       { src: "images/roblox/silly mistake roblox.png", cap: "ahaha bob-" },
-      { src: "images/morepics/;(( sniff.jpeg", cap: "Sniff" },
       { src: "images/morepics/sniff gg ez kids.jpg", cap: "Sniff, GG EZ kids" }
     ]
   },
