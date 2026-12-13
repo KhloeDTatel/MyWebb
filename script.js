@@ -91,7 +91,7 @@ const hobPics = {
       { src: "images/mlbbb/my heroes.png", cap: "My heroes" },
       { src: "images/mlbbb/my mains.png", cap: "My mains" },
       { src: "images/mlbbb/nyehehehe.png", cap: "Nyehehehe" },
-      { src: "images/mlbbb/pandemic i think.png", cap: "Pandemic I think" },
+      { src: "images/mlbbb/pandemic I think.png", cap: "Pandemic I think" },
       { src: "images/mlbbb/socit liga....png", cap: "SOCIT Liga" },
       { src: "images/mlbbb/w my classmates.png", cap: "W my classmates" },
       { src: "images/mlbbb/w my friends.png", cap: "W my friends" },
