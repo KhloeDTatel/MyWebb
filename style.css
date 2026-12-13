@@ -92,27 +92,32 @@ a:active {
   position: absolute;
   top: -45px;
   border-radius: 68% 32% 72% 28% / 58% 42% 58% 42%;
-  opacity: 0.82;
-  animation: petalFall linear infinite;
+  opacity: 0;
+  filter: blur(0.4px);
+  box-shadow: 0 2px 8px rgba(168, 85, 247, 0.14);
+  animation: petalFall ease-in-out infinite;
 }
 
 @keyframes petalFall {
   0% {
-    transform: translateY(-6vh) translateX(0) rotate(0deg);
+    transform: translateY(-8vh) translateX(0) rotate(0deg) scale(0.9);
     opacity: 0;
   }
-  10% {
-    opacity: 0.85;
+  12% {
+    opacity: 0.62;
+  }
+  50% {
+    transform: translateY(52vh) translateX(calc(var(--dx, 95px) * 0.55)) rotate(150deg) scale(1.04);
+    opacity: 0.58;
   }
   88% {
-    opacity: 0.78;
+    opacity: 0.45;
   }
   100% {
-    transform: translateY(112vh) translateX(var(--dx, 95px)) rotate(390deg);
+    transform: translateY(112vh) translateX(var(--dx, 95px)) rotate(310deg) scale(0.92);
     opacity: 0;
   }
 }
-
 .start-wrap {
   position: fixed;
   inset: 0;
@@ -888,14 +893,14 @@ a:active {
   left: 50%;
   top: 50%;
   cursor: pointer;
-  width: 148px;
-  height: 144px;
-  padding: 16px 12px;
+  width: 134px;
+  height: 130px;
+  padding: 14px 10px;
   border: 2.5px solid rgba(255, 255, 255, 0.94);
   border-radius: 52% 48% 46% 54% / 64% 64% 36% 36%;
   color: var(--purp-dark);
   font-family: 'Nunito', sans-serif;
-  font-size: 0.94rem;
+  font-size: 0.88rem;
   font-weight: 800;
   display: flex;
   align-items: center;
@@ -910,58 +915,56 @@ a:active {
   z-index: 2;
 }
 
-.hob-petal-btn::after {
-  content: "";
-  position: absolute;
-  inset: 14px;
-  border-radius: inherit;
-  border: 1px solid rgba(255, 255, 255, 0.45);
-  pointer-events: none;
-}
-
 .hp-0 {
   --px: 0px;
-  --py: -134px;
+  --py: -136px;
   --pr: 0deg;
   background: radial-gradient(circle at 50% 28%, #fff6fa 0%, #fbcfe8 46%, #f472b6 84%, #db2777 100%);
 }
 
 .hp-1 {
-  --px: 128px;
-  --py: -42px;
-  --pr: 18deg;
+  --px: 118px;
+  --py: -68px;
+  --pr: 22deg;
   background: radial-gradient(circle at 68% 35%, #faf5ff 0%, #e9d5ff 46%, #c084fc 84%, #9333ea 100%);
 }
 
 .hp-2 {
-  --px: 82px;
-  --py: 114px;
-  --pr: 32deg;
+  --px: 118px;
+  --py: 68px;
+  --pr: -22deg;
   background: radial-gradient(circle at 60% 65%, #f0f9ff 0%, #bae6fd 46%, #60a5fa 84%, #2563eb 100%);
 }
 
 .hp-3 {
-  --px: -82px;
-  --py: 114px;
-  --pr: -32deg;
-  background: radial-gradient(circle at 40% 65%, #eef2ff 0%, #c7d2fe 46%, #818cf8 84%, #4f46e5 100%);
+  --px: 0px;
+  --py: 136px;
+  --pr: 0deg;
+  background: radial-gradient(circle at 50% 72%, #eef2ff 0%, #c7d2fe 46%, #818cf8 84%, #4f46e5 100%);
 }
 
 .hp-4 {
-  --px: -128px;
-  --py: -42px;
-  --pr: -18deg;
-  background: radial-gradient(circle at 32% 35%, #fff2f8 0%, #f9a8d4 46%, #c084fc 84%, #7e22ce 100%);
+  --px: -118px;
+  --py: 68px;
+  --pr: 22deg;
+  background: radial-gradient(circle at 32% 65%, #fff2f8 0%, #f9a8d4 46%, #c084fc 84%, #7e22ce 100%);
+}
+
+.hp-5 {
+  --px: -118px;
+  --py: -68px;
+  --pr: -22deg;
+  background: radial-gradient(circle at 32% 35%, #f0f9ff 0%, #fbcfe8 46%, #a855f7 84%, #6d28d9 100%);
 }
 
 .hob-petal-btn span {
   display: inline-block;
 }
 
-.hp-1 span { transform: rotate(-18deg); }
-.hp-2 span { transform: rotate(-32deg); }
-.hp-3 span { transform: rotate(32deg); }
-.hp-4 span { transform: rotate(18deg); }
+.hp-1 span { transform: rotate(-22deg); }
+.hp-2 span { transform: rotate(22deg); }
+.hp-4 span { transform: rotate(-22deg); }
+.hp-5 span { transform: rotate(22deg); }
 
 .hob-petal-btn:hover {
   transform: translate(calc(-50% + var(--px)), calc(-50% + var(--py))) rotate(var(--pr)) scale(1.1);
@@ -1793,7 +1796,8 @@ a:active {
   .hp-1 span,
   .hp-2 span,
   .hp-3 span,
-  .hp-4 span {
+  .hp-4 span 
+  .hp-5 span {
     transform: none;
   }
 

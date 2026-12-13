@@ -18,7 +18,6 @@ const hobPics = {
       { src: "images/roblox/2p game.png", cap: "2p Game" },
       { src: "images/roblox/brookhaven.png", cap: "Brookhaven" },
       { src: "images/roblox/silly mistake roblox.png", cap: "ahaha bob-" },
-      { src: "images/morepics/;(( sniff.jpeg", cap: "Sniff" },
       { src: "images/morepics/sniff gg ez kids.jpg", cap: "Sniff, GG EZ kids" }
     ]
   },
@@ -81,8 +80,26 @@ const hobPics = {
       { src: "images/morepics/wahcalookin at.jpeg", cap: "What am I looking at" },
       { src: "images/morepics/wimming  w frens.jpeg", cap: "Swimming with friends" }
     ]
+  },
+  mlbb: {
+    title: "Mobile Legends",
+    items: [
+      { src: "images/mlbbb/grindss.png", cap: "Grindss" },
+      { src: "images/mlbbb/immortall.png", cap: "Immortal" },
+      { src: "images/mlbbb/me w cho.png", cap: "Me w Cho" },
+      { src: "images/mlbbb/more of my frens.png", cap: "More of my frens" },
+      { src: "images/mlbbb/my heroes.png", cap: "My heroes" },
+      { src: "images/mlbbb/my mains.png", cap: "My mains" },
+      { src: "images/mlbbb/nyehehehe.png", cap: "Nyehehehe" },
+      { src: "images/mlbbb/pandemic i think.png", cap: "Pandemic I think" },
+      { src: "images/mlbbb/socit liga....png", cap: "SOCIT Liga" },
+      { src: "images/mlbbb/w my classmates.png", cap: "W my classmates" },
+      { src: "images/mlbbb/w my friends.png", cap: "W my friends" },
+      { src: "images/mlbbb/winstreak w cho.png", cap: "Winstreak w Cho" }
+    ]
   }
 };
+
 
 const lifePics = [
   { src: "images/pics/ayalatriangle.jpg", cap: "Ayala Triangle", cat: "trips" },
@@ -197,18 +214,18 @@ function makePetals() {
     "linear-gradient(135deg, #fbcfe8, #a855f7)"
   ];
 
-  for (let i = 0; i < 48; i++) {
+  for (let i = 0; i < 14; i++) {
     const p = document.createElement("div");
     p.className = "floating-petal";
-    const sz = Math.random() * 14 + 10;
-    const dx = (Math.random() > 0.5 ? 1 : -1) * (Math.random() * 110 + 40);
+    const sz = Math.random() * 12 + 11;
+    const dx = (Math.random() > 0.5 ? 1 : -1) * (Math.random() * 140 + 60);
     p.style.width = `${sz}px`;
-    p.style.height = `${sz * 0.8}px`;
+    p.style.height = `${sz * 0.78}px`;
     p.style.left = `${Math.random() * 100}vw`;
     p.style.background = cols[i % cols.length];
     p.style.setProperty("--dx", `${dx}px`);
-    p.style.animationDuration = `${Math.random() * 7 + 6.5}s`;
-    p.style.animationDelay = `${Math.random() * -12}s`;
+    p.style.animationDuration = `${Math.random() * 12 + 18}s`;
+    p.style.animationDelay = `${Math.random() * -28}s`;
     bg.appendChild(p);
   }
 }
@@ -426,7 +443,7 @@ function setupChat() {
     "Are you taken?":
       "Yes! Currently we're 2years (I the one who chased for a yr>//<)",
     "Why this specific theme/aesthetic?":
-      "It aligns to my first theme which is cotton candy, I just tweaked it to Japanese Sakura petal flowing because currently I binge watch Japanese anime and its motivating, the color came from my fave flowers which are hydrangeas.",
+      "It aligns to my first theme which is cotton candy, I just tweaked it to fit petal theme with flowing because I'm fond with Hydgrangeas which the color came from my fave flowers which are hydrangeas (pink, blue and purple).",
     "How long did it take you to build this site?":
       "idk maybe prolly estimated 5 hrs of coding per day inconsistent days but it took me 5 months. From 1st yr 2nd sem to 2nd yr 1st sem sembreak.",
     "Which project was born purely out of spite or mild inconvenience?":
@@ -436,7 +453,9 @@ function setupChat() {
     "If you weren't in tech or design, what would your alternate-universe career be?":
       "Field Archaeologist / Geologist because I like reading, specifically history. I'm amazed how previous civilizations lived and perished, how the past have shaped us, also the beliefs of other countries/ places. I like learning it.",
     "What is a flaw or habit you're actively trying to unlearn right now?":
-      "Perfectionism, but its etched deep in my bonez. Simply high standards."
+      "Perfectionism, but its etched deep in my bonez. Simply high standards.",
+    "How or when did you become motivated to keep learning and improving your skills?":
+    "Growing up, I've seen how capable my sisters are (Math wizz and debate pro) I look up to them and are also amazed how they can juggle things yet still find enjoyment in studying especially me elder sister who sits 13+hrs a day just to review lessons during finals (clue: BS Stats)"
   };
 
   function typeMsg(el, txt) {
@@ -630,7 +649,8 @@ function setupVue() {
             { key: "roblox", label: "Roblox" },
             { key: "manhwa", label: "Manhwa & Novel" },
             { key: "genshin", label: "Genshin" },
-            { key: "moments", label: "Random Moments" }
+            { key: "moments", label: "Random Moments" },
+            { key: "mlbb", label: "Mobile Legends" }
           ],
           hobPics
         };
